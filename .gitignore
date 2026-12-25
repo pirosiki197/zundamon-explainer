@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+voice/
+portraits/
+frames/
+media/
+*.psd
+*.wav
+*.mp3
+*.mp4

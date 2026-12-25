@@ -1,0 +1,11 @@
+[project]
+name = "zundamon-explainer"
+version = "0.1.0"
+# manimpango は 3.14 でビルドできない
+requires-python = "==3.13.*"
+dependencies = ["manim>=0.22", "psd-tools>=1.28"]
+
+[tool.uv]
+# Debian の /usr/bin/python3 には Python.h がなく、manimpango をビルドできない
+python-preference = "only-managed"
+package = false
